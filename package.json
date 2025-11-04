@@ -1,0 +1,34 @@
+{
+  "name": "hardhat",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:blind-auction": "hardhat test test/BlindAuction.ts",
+    "deploy:nft": "hardhat run scripts/deploy-nft.ts",
+    "deploy:token": "hardhat run scripts/deploy-confidential-token.ts",
+    "deploy:auction": "hardhat run scripts/deploy-blind-auction.ts",
+    "deploy": "hardhat run scripts/deploy-blind-auction.ts",
+    "interact": "hardhat run scripts/interact-blind-auction.ts",
+    "clean": "hardhat clean",
+    "node": "hardhat node"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.4",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.1",
+    "@types/node": "^22.19.0",
+    "dotenv": "^17.2.3",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.11",
+    "typescript": "~5.8.3",
+    "viem": "^2.38.6"
+  },
+  "dependencies": {
+    "@fhevm/solidity": "0.7.0",
+    "@openzeppelin/confidential-contracts": "^0.2.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@zama-fhe/oracle-solidity": "^0.1.0",
+    "encrypted-types": "^0.0.4"
+  }
+}
